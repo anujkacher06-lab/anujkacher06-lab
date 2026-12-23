@@ -9,6 +9,7 @@
 
 <!-- 2. GREETING + ANIMATED TYPING EFFECT -->
 <div align="center">
+  <img src="./avatar.png" width="148" alt="Anuj Kacher AI/ML Avatar" />
   <h1>Hi there! I'm Anuj Kacher 👋</h1>
 
   <a href="https://github.com/anujkacher06-lab">
