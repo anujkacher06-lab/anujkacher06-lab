@@ -1,7 +1,7 @@
 <!-- 1. LARGE BANNER WITH NAME AND ROLE -->
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:3b0a12,100:E50914&height=220&section=header&text=Anuj%20Kacher&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Full%20Stack%20%26%20AI%20Developer&descSize=18&descColor=ffb3bd&descAlignY=60&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:3b0a12,100:E50914&height=220&section=header&text=Anuj%20Kacher&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20Data%20Science%20Enthusiast&descSize=19&descColor=ffb3bd&descAlignY=60&animation=fadeIn"
     width="100%"
     alt="Anuj Kacher Banner"
   />
@@ -13,7 +13,7 @@
 
   <a href="https://github.com/anujkacher06-lab">
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=FF2E4C&center=true&vCenter=true&width=650&lines=Building+Interactive+3D+%26+AI-Powered+Web+Apps;Full+Stack+Developer+%7C+React+%2B+TypeScript+%2B+Python;Exploring+Agentic+AI+%26+Modern+Web+Experiences;Always+Learning%2C+Shipping%2C+and+Iterating+%F0%9F%9A%80"
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=FF2E4C&center=true&vCenter=true&width=680&lines=AI%2FML+Engineer+%7C+Data+Science+Enthusiast;Building+Agentic+AI+%26+Intelligent+Systems;Python+%7C+Machine+Learning+%7C+Deep+Learning+%7C+NLP;Turning+Raw+Data+into+Real-World+Insights+%F0%9F%93%8A"
       alt="Typing SVG"
     />
   </a>
@@ -65,9 +65,9 @@
   <br/><br/>
 
   <p>
-    I'm a passionate <b>Computer Science student &amp; Full Stack Developer</b> who loves turning ambitious ideas into sleek, high-performance web applications.<br/>
-    Currently exploring <b>Agentic AI dashboards, interactive 3D interfaces (Three.js / R3F), and scalable full-stack systems</b>.<br/>
-    I enjoy clean UI design, writing maintainable TypeScript &amp; Python, and continuously leveling up my problem-solving skills.
+    I'm an <b>AI/ML Engineer</b> who loves working in the <b>Data Science</b> field — transforming raw data into intelligent models and actionable insights.<br/>
+    Currently exploring <b>Agentic AI systems, Machine Learning pipelines, Deep Learning, and interactive AI dashboards</b> like <b>Agent HQ</b>.<br/>
+    Passionate about clean data engineering, model experimentation, and building real-world AI products from research to deployment.
   </p>
 </div>
 
@@ -85,11 +85,11 @@
         <h3>Agent HQ</h3>
         <p>Interactive 3D isometric AI-agent command center featuring 31 agents across 8 rooms, a shared-memory Brain hub, Web Speech API voice mode, dynamic sub-agent spawning, and a human-in-the-loop task board.</p>
         <p>
+          <img src="https://img.shields.io/badge/Agentic_AI-0d1117?style=flat-square&logo=openai&logoColor=FF2E4C" alt="Agentic AI" />
           <img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=FF2E4C" alt="React" />
           <img src="https://img.shields.io/badge/Three.js-0d1117?style=flat-square&logo=threedotjs&logoColor=FF2E4C" alt="Three.js" />
           <img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=FF2E4C" alt="TypeScript" />
           <img src="https://img.shields.io/badge/Tailwind-0d1117?style=flat-square&logo=tailwindcss&logoColor=FF2E4C" alt="Tailwind CSS" />
-          <img src="https://img.shields.io/badge/Zustand-0d1117?style=flat-square&logo=react&logoColor=FF2E4C" alt="Zustand" />
         </p>
         <a href="https://github.com/anujkacher06-lab/Agent-HQ">
           <img src="https://img.shields.io/badge/View_Repository-E50914?style=for-the-badge&logo=github&logoColor=white" alt="View Agent HQ" />
@@ -98,7 +98,7 @@
     </tr>
   </table>
 
-  <!-- Add more project <td> cells inside the table above whenever you ship new repos! -->
+  <!-- Add more AI/ML & Data Science project <td> cells inside the table above whenever you push them! -->
 </div>
 
 <br/>
@@ -134,6 +134,11 @@
 <div align="center">
   <h2><img src="https://img.shields.io/badge/TECH_STACK-0d1117?style=for-the-badge&labelColor=E50914" alt="Tech Stack" /></h2>
 
+  <h3>AI / ML &amp; Data Science</h3>
+  <p>
+    <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,opencv&theme=dark" alt="AI/ML & Data Science Stack" />
+  </p>
+
   <h3>Frontend</h3>
   <p>
     <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind,threejs&theme=dark" alt="Frontend Stack" />
@@ -141,17 +146,17 @@
 
   <h3>Backend</h3>
   <p>
-    <img src="https://skillicons.dev/icons?i=nodejs,express,python,java&theme=dark" alt="Backend Stack" />
+    <img src="https://skillicons.dev/icons?i=python,fastapi,flask,nodejs,express&theme=dark" alt="Backend Stack" />
   </p>
 
   <h3>Database</h3>
   <p>
-    <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,firebase&theme=dark" alt="Database Stack" />
+    <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase&theme=dark" alt="Database Stack" />
   </p>
 
   <h3>Tools</h3>
   <p>
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,docker&theme=dark" alt="Tools Stack" />
+    <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux&theme=dark" alt="Tools Stack" />
   </p>
 </div>
 
@@ -189,9 +194,9 @@
 <!-- 9. FOOTER QUOTE -->
 <div align="center">
   <p>
-    <i>"Code is like humor. When you have to explain it, it's bad." — Cory House</i>
+    <i>"Without data, you're just another person with an opinion." — W. Edwards Deming</i>
   </p>
-  <sub>Built with caffeine, curiosity &amp; clean commits · <b>Anuj Kacher</b></sub>
+  <sub>Building intelligent systems &amp; turning data into impact · <b>Anuj Kacher</b></sub>
 </div>
 
 <br/>
